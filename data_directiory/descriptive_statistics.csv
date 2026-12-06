@@ -1,0 +1,14 @@
+﻿,Motorway ,Off-motorway sample ,Off-motorway population 
+n,38.0,120.0,673.0
+Dispersion divisor,38.0,119.0,673.0
+Mean,1.80674,1.73238,1.72914
+Median,1.7875,1.7125,1.711
+Variance (EUR^2/L^2),0.00836,0.00444,0.00384
+Standard deviation,0.09144,0.06661,0.06199
+Minimum,1.679,1.611,1.607
+Q1,1.7515,1.6835,1.679
+Q3,1.839,1.789,1.781
+Maximum,2.101,1.989,1.989
+Range,0.422,0.378,0.382
+IQR,0.0875,0.1055,0.102
+Skewness,1.68185,0.735,0.61783
