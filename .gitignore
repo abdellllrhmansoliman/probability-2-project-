@@ -1,9 +1,0 @@
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.idea/
-.pytest_cache/
-.env
-ANA_KALAST.txt
-fuel_prices_probability_project.iml
