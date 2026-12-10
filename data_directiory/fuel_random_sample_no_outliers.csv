@@ -1,0 +1,156 @@
+﻿StationID,StationType,PriceEURPerLitre
+77116001,Motorway,1.767
+77130012,Motorway,1.785
+77130013,Motorway,1.821
+77260010,Motorway,1.727
+77260011,Motorway,1.767
+77410008,Motorway,1.749
+77410009,Motorway,1.679
+77550004,Motorway,1.839
+77550005,Motorway,1.839
+77600003,Motorway,1.734
+77600004,Motorway,1.734
+77760003,Motorway,1.767
+78140008,Motorway,1.803
+78350002,Motorway,1.709
+78630008,Motorway,1.899
+78630009,Motorway,1.864
+78710004,Motorway,1.852
+78710005,Motorway,1.709
+91100014,Motorway,1.889
+91100015,Motorway,1.869
+91100017,Motorway,1.769
+91250011,Motorway,1.769
+91460014,Motorway,1.779
+91570003,Motorway,1.759
+91640003,Motorway,1.737
+91640004,Motorway,1.934
+93120004,Motorway,1.819
+93120005,Motorway,1.699
+94000010,Motorway,1.704
+94003002,Motorway,1.801
+94150005,Motorway,1.799
+95470004,Motorway,1.886
+95470008,Motorway,1.826
+95480002,Motorway,1.796
+95480003,Motorway,1.786
+95570009,Motorway,1.789
+75008009,Off motorway,1.824
+75012020,Off motorway,1.819
+75014012,Off motorway,1.824
+75015011,Off motorway,1.726
+77100008,Off motorway,1.672
+77100022,Off motorway,1.672
+77127001,Off motorway,1.679
+77140011,Off motorway,1.769
+77150003,Off motorway,1.695
+77183001,Off motorway,1.689
+77200001,Off motorway,1.779
+77250004,Off motorway,1.665
+77300005,Off motorway,1.799
+77330002,Off motorway,1.799
+77340006,Off motorway,1.699
+77346001,Off motorway,1.685
+77360001,Off motorway,1.699
+77400012,Off motorway,1.679
+77410001,Off motorway,1.771
+77500004,Off motorway,1.64
+77580002,Off motorway,1.664
+77610003,Off motorway,1.649
+77680003,Off motorway,1.66
+77700001,Off motorway,1.711
+77710001,Off motorway,1.639
+77760002,Off motorway,1.801
+77820003,Off motorway,1.639
+78000005,Off motorway,1.728
+78000008,Off motorway,1.811
+78000021,Off motorway,1.769
+78150005,Off motorway,1.669
+78180011,Off motorway,1.685
+78200012,Off motorway,1.794
+78230002,Off motorway,1.714
+78250005,Off motorway,1.689
+78270002,Off motorway,1.654
+78280003,Off motorway,1.774
+78310006,Off motorway,1.774
+78340004,Off motorway,1.689
+78340005,Off motorway,1.774
+78380004,Off motorway,1.719
+78390003,Off motorway,1.655
+78390005,Off motorway,1.779
+78410004,Off motorway,1.789
+78500001,Off motorway,1.718
+78520002,Off motorway,1.709
+78560004,Off motorway,1.716
+78590003,Off motorway,1.655
+78630004,Off motorway,1.78
+78630010,Off motorway,1.689
+78680002,Off motorway,1.779
+78700001,Off motorway,1.674
+78730001,Off motorway,1.699
+91000001,Off motorway,1.781
+91000004,Off motorway,1.679
+91090001,Off motorway,1.701
+91100019,Off motorway,1.69
+91130007,Off motorway,1.689
+91140003,Off motorway,1.611
+91180002,Off motorway,1.635
+91190011,Off motorway,1.709
+91300007,Off motorway,1.7
+91300019,Off motorway,1.716
+91360003,Off motorway,1.708
+91400005,Off motorway,1.669
+91410004,Off motorway,1.689
+91570004,Off motorway,1.719
+91600005,Off motorway,1.789
+91670001,Off motorway,1.648
+91800005,Off motorway,1.685
+92000015,Off motorway,1.829
+92000024,Off motorway,1.739
+92120004,Off motorway,1.859
+92140016,Off motorway,1.725
+92160001,Off motorway,1.709
+92210008,Off motorway,1.749
+92300013,Off motorway,1.719
+92330002,Off motorway,1.829
+92340002,Off motorway,1.809
+92400016,Off motorway,1.819
+92700024,Off motorway,1.779
+93000011,Off motorway,1.749
+93100017,Off motorway,1.719
+93150011,Off motorway,1.654
+93160005,Off motorway,1.709
+93190004,Off motorway,1.819
+93200008,Off motorway,1.909
+93240009,Off motorway,1.819
+93250009,Off motorway,1.849
+93270001,Off motorway,1.655
+93300008,Off motorway,1.719
+93300010,Off motorway,1.789
+93330004,Off motorway,1.672
+93330005,Off motorway,1.799
+93330006,Off motorway,1.709
+93390001,Off motorway,1.668
+93400010,Off motorway,1.812
+93420004,Off motorway,1.739
+93700003,Off motorway,1.711
+94100005,Off motorway,1.709
+94100011,Off motorway,1.789
+94200008,Off motorway,1.801
+94220004,Off motorway,1.805
+94340008,Off motorway,1.789
+94380002,Off motorway,1.706
+94430003,Off motorway,1.665
+94440001,Off motorway,1.829
+94600005,Off motorway,1.659
+95100006,Off motorway,1.809
+95100032,Off motorway,1.711
+95150005,Off motorway,1.709
+95220006,Off motorway,1.799
+95290001,Off motorway,1.674
+95380002,Off motorway,1.819
+95520001,Off motorway,1.643
+95610008,Off motorway,1.829
+95640002,Off motorway,1.691
+95740005,Off motorway,1.689
+95800003,Off motorway,1.657
